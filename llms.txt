@@ -1,0 +1,18 @@
+# UnlimitedBD NetOps Command Center
+
+> Create a standalone operations dashboard from authorized timestamped device and service health observations, with freshness states and interactive filtering.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: As-of timestamp, freshness threshold, symbolic service and device IDs, observations and optional short operator notes.
+
+Outputs: Standalone escaped HTML dashboard and counts by up, down, stale or unknown.
+
+Limits: Local static dashboard, not live network management or automatic discovery. Observations are supplied by external authorized collectors; statuses are not independently measured. No remote links, credentials, command execution or network requests.

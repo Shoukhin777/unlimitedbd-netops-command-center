@@ -1,0 +1,34 @@
+{
+  "as_of": 100,
+  "max_age": 30,
+  "services": [
+    {
+      "id": "demo-router",
+      "group": "network",
+      "at": 90,
+      "healthy": true,
+      "note": "Sample observation"
+    },
+    {
+      "id": "demo-storage",
+      "group": "storage",
+      "at": 60,
+      "healthy": true,
+      "note": "Old observation"
+    },
+    {
+      "id": "demo-worker",
+      "group": "compute",
+      "at": 95,
+      "healthy": false,
+      "note": "Review needed"
+    },
+    {
+      "id": "demo-spare",
+      "group": "compute",
+      "at": null,
+      "healthy": null,
+      "note": "Not observed"
+    }
+  ]
+}

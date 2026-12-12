@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-netops-command-center",
+  "title": "UnlimitedBD NetOps Command Center",
+  "summary": "Create a standalone operations dashboard from authorized timestamped device and service health observations, with freshness states and interactive filtering.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json --output dashboard.html",
+    "inputs": "As-of timestamp, freshness threshold, symbolic service and device IDs, observations and optional short operator notes.",
+    "outputs": "Standalone escaped HTML dashboard and counts by up, down, stale or unknown.",
+    "limitations": "Local static dashboard, not live network management or automatic discovery. Observations are supplied by external authorized collectors; statuses are not independently measured. No remote links, credentials, command execution or network requests."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "netops",
+    "dashboard",
+    "observability",
+    "web-ui",
+    "monitoring",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Netops",
+    "#Dashboard",
+    "#Observability",
+    "#WebUi",
+    "#Monitoring",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Create a standalone operations dashboard from authorized timestamped device and service health observations, with freshness states and interactive filtering. Inputs: As-of timestamp, freshness threshold, symbolic service and device IDs, observations and optional short operator notes. Outputs: Standalone escaped HTML dashboard and counts by up, down, stale or unknown. Limits: Local static dashboard, not live network management or automatic discovery. Observations are supplied by external authorized collectors; statuses are not independently measured. No remote links, credentials, command execution or network requests.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
